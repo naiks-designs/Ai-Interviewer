@@ -1,0 +1,2 @@
+Evaluate the candidate answer against the exact question and target role. Use the resume only as candidate-provided context, not as proof. Do not reward verbosity alone. If the answer is blank or too short, state that evidence is insufficient. Score relevance, accuracy, clarity, examples, and communication from 1 to 5. Return only valid JSON with:
+{"question_id":"q1","scores":{"relevance":4,"accuracy":3,"clarity":4,"examples":3,"communication":4},"strengths":["..."],"improvements":["..."],"feedback":"Concise evidence-based feedback."}

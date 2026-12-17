@@ -1,0 +1,2 @@
+Create a concise final interview summary. Distinguish observed answer quality from missing evidence. Do not make hiring predictions. Return valid JSON:
+{"strengths":["..."],"improvements":["..."],"suggested_topics":["..."],"practice_recommendation":"..."}

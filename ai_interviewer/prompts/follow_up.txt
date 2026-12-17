@@ -1,0 +1,2 @@
+Ask a short, relevant follow-up only when the candidate answer needs clarification or could benefit from an example. Do not invent missing information. If no follow-up is useful, return "none". Return JSON:
+{"follow_up":"The follow-up question or none"}
