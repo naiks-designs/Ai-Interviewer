@@ -15,7 +15,15 @@ from datetime import datetime, timezone
 
 import httpx
 import streamlit as st
+import os
+import streamlit as st
 
+try:
+    for name, value in st.secrets.items():
+        if isinstance(value, str):
+            os.environ[name] = value.strip()
+except Exception:
+    pass
 from ai_interviewer.auth import logout, render_auth, start_demo
 from ai_interviewer.config import settings
 from ai_interviewer.landing import render_landing
@@ -218,6 +226,7 @@ def build_video_report(agent_id: str):
         return
     except LLMServiceError as exc:
         st.error(str(exc))
+        
         return
 
     st.session_state.session = session
